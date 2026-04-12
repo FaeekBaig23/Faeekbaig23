@@ -21,10 +21,10 @@ I'm a **Computer Engineering student** passionate about turning data into decisi
 ## 🛠 Tech Stack
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,kotlin,dart,java,c,js,php&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,kotlin,dart,java,c&theme=dark" />
 
 ### Frameworks & Platforms
-<img src="https://skillicons.dev/icons?i=ktor,gradle,flutter,django,bootstrap,tailwind,gcp,tensorflow,opencv&theme=dark" />
+<img src="https://skillicons.dev/icons?i=ktor,gradle,flutter,django,bootstrap,gcp,tensorflow,opencv&theme=dark" />
 
 ### Data Analytics
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
