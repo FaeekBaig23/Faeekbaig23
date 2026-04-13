@@ -66,7 +66,7 @@ I'm a **Computer Engineering student** passionate about turning data into decisi
 [![Email](https://skillicons.dev/icons?i=gmail)](mailto:faeekbaig23@email.com)
 
 </div>
----
+
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=FaeekBaig23&style=flat-square&color=6366F1" alt="Profile views" />
